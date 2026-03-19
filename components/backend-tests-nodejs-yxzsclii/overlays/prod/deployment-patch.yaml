@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.9
+      - image: quay.io/chetna14manku_org/backend-tests-nodejs-yxzsclii:2cbcf9089af2a2568df2bdc7db2e7bb120a49446
         name: container-image  
